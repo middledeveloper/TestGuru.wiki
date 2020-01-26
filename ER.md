@@ -1,1 +1,1 @@
-![TestGuru ER Diagramm](https://ibb.co/D8zqBDy)
+TestGuru ER Diagramm: https://ibb.co/D8zqBDy
